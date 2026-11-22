@@ -1,0 +1,13 @@
+/**
+ * Fancy Imagebar
+ */
+.jc-fancy-imagebar {
+  overflow: hidden;
+}
+.jc-fancy-imagebar img {
+  object-fit: cover;
+  object-position: left;
+}
+.jc-fancy-imagebar-map area {
+  outline: none;
+}

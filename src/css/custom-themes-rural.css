@@ -1,0 +1,36 @@
+.wt-theme-_myartjaub_ruraltheme_ .jc-fancy-imagebar {
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (min-width: 992px) {
+  .wt-theme-_myartjaub_ruraltheme_ .jc-fancy-imagebar {
+    max-width: 960px;
+  }
+}
+@media (min-width: 1200px) {
+  .wt-theme-_myartjaub_ruraltheme_ .jc-fancy-imagebar {
+    max-width: 1140px;
+  }
+}
+@media (min-width: 1400px) {
+  .wt-theme-_myartjaub_ruraltheme_ .jc-fancy-imagebar {
+    max-width: 1320px;
+  }
+}
+.wt-theme-_myartjaub_ruraltheme_ .jc-fancy-imagebar {
+  width: 100%;
+  max-width: 95vw;
+}
+@media (min-width: 768px) {
+  .wt-theme-_myartjaub_ruraltheme_ .jc-fancy-imagebar {
+    max-width: 85vw;
+  }
+}
+.wt-theme-_myartjaub_ruraltheme_ .jc-fancy-imagebar {
+  border-left: 15px solid white;
+  border-right: 15px solid white;
+}
+.wt-theme-_myartjaub_ruraltheme_ .container-lg {
+  padding-left: 15px !important;
+  padding-right: 15px !important;
+}

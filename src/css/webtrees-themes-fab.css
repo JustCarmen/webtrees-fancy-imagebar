@@ -1,0 +1,23 @@
+.wt-theme-fab .jc-fancy-imagebar {
+  border: 5px solid #EEE;
+  border-bottom-right-radius: 0.25rem;
+  border-bottom-left-radius: 0.25rem;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .wt-theme-fab .jc-fancy-imagebar {
+    max-width: 960px;
+  }
+}
+@media (min-width: 1200px) {
+  .wt-theme-fab .jc-fancy-imagebar {
+    max-width: 1140px;
+  }
+}
+@media (min-width: 1400px) {
+  .wt-theme-fab .jc-fancy-imagebar {
+    max-width: 1320px;
+  }
+}
